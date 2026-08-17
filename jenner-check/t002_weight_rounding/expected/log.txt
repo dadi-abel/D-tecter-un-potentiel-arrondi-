@@ -1,0 +1,50 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA REP_VS
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote REP_VS (20 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA REP_VS_WEIGHT
+
+
+NOTE: Read 20 rows from REP_VS.
+NOTE: Wrote REP_VS_WEIGHT (20 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA REP_VS_WEIGHT
+
+
+NOTE: Read 16 rows from REP_VS_WEIGHT.
+NOTE: Wrote REP_VS_WEIGHT (16 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=REP_VS_WEIGHT
+
+NOTE: Read 16 rows from REP_VS_WEIGHT.
+NOTE: Wrote REP_VS_WEIGHT (16 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SQL 
+
+NOTE: Table REP_VS_WEIGHT1 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table REP_VS_WEIGHT2 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA RESULT_WEIGHT
+
+
+NOTE: Read 6 rows from REP_VS_WEIGHT2.
+NOTE: Wrote RESULT_WEIGHT (6 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=RESULT_WEIGHT
+
+NOTE: PROC PRINT completed: 6 observations printed, 4 variables

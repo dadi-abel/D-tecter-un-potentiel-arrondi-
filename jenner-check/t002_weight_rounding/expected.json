@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-17T07:47:00Z",
+  "_captured_run_id": "r_b76f8caba885463f89a9aceb8b050e8d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote REP_VS_WEIGHT (16 rows, 4 columns).",
+    "NOTE: Table REP_VS_WEIGHT1 created.",
+    "NOTE: Table REP_VS_WEIGHT2 created.",
+    "NOTE: Wrote RESULT_WEIGHT (6 rows, 4 columns).",
+    "NOTE: PROC PRINT completed: 6 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

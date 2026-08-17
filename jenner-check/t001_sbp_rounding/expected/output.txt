@@ -1,0 +1,16 @@
+                               Systolic Blood Pressure (mmHg) — rounding check by site
+
+               RESULT  SITEID  LASTDIGIT  OCCURENCE
+NO POTENTIAL ROUNDING  S001    0                  5
+                       S001    2                  1
+NO POTENTIAL ROUNDING  S001    5                  2
+                       S001    8                  2
+                       S002    1                  1
+                       S002    2                  1
+                       S002    3                  1
+                       S002    4                  1
+                       S002    6                  1
+                       S002    7                  2
+                       S002    8                  1
+                       S002    9                  2
+

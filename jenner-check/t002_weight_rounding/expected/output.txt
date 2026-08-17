@@ -1,0 +1,10 @@
+                                           Weight — rounding check by site
+
+               RESULT  SITEID  LASTDIGIT  OCCURENCE
+POTENTIAL ROUNDING     S001    0                  6
+NO POTENTIAL ROUNDING  S001    5                  2
+                       S002    2                  2
+                       S002    4                  1
+                       S002    6                  2
+                       S002    8                  3
+
