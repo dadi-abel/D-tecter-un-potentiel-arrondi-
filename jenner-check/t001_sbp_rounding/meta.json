@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_sbp_rounding",
+  "source_file": "AB15003_Check_Rounded_Potential.sas",
+  "source_blob_sha": "3aea29ea51ab46d91cc61c7abc59199a3cf0541d",
+  "source_commit": "221d10f8aa809a7bc1b32bba9962c64563081d78",
+  "notes": "SBP block: PUT/SUBSTR last-digit extraction + two-stage PROC SQL GROUP BY tally + >50% rounding classification, unmodified from the study script. LIBNAME AB15003 (H:\\ network share) replaced with an inline 20-row mock of COUNTRYID/SITEID/SBP across two sites; the ODS tagsets.excelxp export to a hardcoded H:\\ path replaced with PROC PRINT of RESULT."
+}
